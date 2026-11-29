@@ -20,11 +20,11 @@ A complete delivery pipeline for a full-stack task management application. Provi
 
 ## Architecture
 
-![Complete AWS DevSecOps architecture: GitHub Actions, seven security scanners, DefectDojo, Terraform, ECR, and separate staging and production services on ECS Fargate](docs/assets/architecture/SecureTask-AWS-Architecture.png)
+![SecureTask AWS runtime with separate staging and production load balancers, private ECS Fargate services, and RDS PostgreSQL databases](docs/assets/architecture/SecureTask-AWS-Runtime.png)
 
-[Open the full-resolution diagram](docs/assets/architecture/SecureTask-AWS-Architecture.png) · [Scalable SVG](docs/assets/architecture/SecureTask-AWS-Architecture.svg) · [Diagram credits](docs/assets/architecture/CREDITS.md)
+[AWS runtime](docs/assets/architecture/SecureTask-AWS-Runtime.png) · [Secure release pipeline](docs/assets/architecture/SecureTask-Secure-Release.png) · [Terraform lifecycle](docs/assets/architecture/SecureTask-Terraform-Lifecycle.png) · [Diagram credits](docs/assets/architecture/CREDITS.md)
 
-The diagram brings together three parts of the project:
+The diagrams reflect the Terraform and GitHub Actions configuration at [`1da3ea1`](https://github.com/akupheaws/SecureTask-DevSecOps-Project/commit/1da3ea18a896f6880c01c870da8bf079726e10da). The Terraform lifecycle diagram identifies the settings expected to block Checkov preflight at that revision.
 
 | Area | How it works |
 | --- | --- |

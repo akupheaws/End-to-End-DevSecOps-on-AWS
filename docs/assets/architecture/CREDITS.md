@@ -1,6 +1,12 @@
 # Architecture diagram credits
 
-Architecture and layout: **Akuphe — Secure Task By Akuphe**. These overview files accompany the project's README. The PNG is 3840 × 2160; the SVG embeds its image assets.
+## Lucidchart diagrams
+
+Architecture by **Dieudonne Akuphe**. Each Lucidchart export carries the watermark **ARCHITECTURE BY DIEUDONNE AKUPHE**. The [AWS runtime](SecureTask-AWS-Runtime.png), [secure release pipeline](SecureTask-Secure-Release.png), and [Terraform lifecycle](SecureTask-Terraform-Lifecycle.png) reflect the repository configuration at [`1da3ea1`](https://github.com/akupheaws/SecureTask-DevSecOps-Project/commit/1da3ea18a896f6880c01c870da8bf079726e10da). The diagrams use Lucidchart’s AWS architecture shapes.
+
+## Original overview
+
+Architecture and layout by **Akuphe — Secure Task By Akuphe**. The [overview PNG](SecureTask-AWS-Architecture.png) is 3840 × 2160. The [SVG](SecureTask-AWS-Architecture.svg) embeds its image assets.
 
 The diagram shows the project's intended, remediated architecture. It does not indicate that AWS resources are currently running.
 
